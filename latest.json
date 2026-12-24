@@ -1,0 +1,5 @@
+{
+  "version": "1.0.22",
+  "url": "https://raw.githubusercontent.com/MiaAce/acesells-updates/main/AceSells.MCLauncher.exe",
+  "notes": "1.0.22 - Loading Engine screen after intro, CurseForge search-first (no auto fetch), login port-reuse fix"
+}
