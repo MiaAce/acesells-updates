@@ -1,0 +1,5 @@
+{
+  "version": "1.0.40",
+  "url": "https://raw.githubusercontent.com/MiaAce/acesells-updates/main/AceSells.MCLauncher.exe",
+  "notes": "1.0.40 - Forge 1.21.4+ launch fix: duplicate libraries (guava/failureaccess) removed from classpath; new installations can open"
+}
