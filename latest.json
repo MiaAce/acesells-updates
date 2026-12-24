@@ -1,0 +1,5 @@
+{
+  "version": "1.0.14",
+  "url": "https://raw.githubusercontent.com/MiaAce/acesells-updates/main/AceSells.MCLauncher.exe",
+  "notes": "1.0.14 - heartbeat to api.acesells.fr every 60s (live stats)"
+}
