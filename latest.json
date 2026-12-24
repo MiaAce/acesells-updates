@@ -1,0 +1,5 @@
+{
+  "version": "1.0.21",
+  "url": "https://raw.githubusercontent.com/MiaAce/acesells-updates/main/AceSells.MCLauncher.exe",
+  "notes": "1.0.21 - self-healing engine cache (hash-named, verified), engine temp dir in app cache"
+}
